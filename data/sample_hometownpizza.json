@@ -1,0 +1,16 @@
+{
+  "matches_url": "https://hometownpizza.ca",
+  "analysis": {
+    "pages_crawled": 1,
+    "business_name": "Hometown Pizza",
+    "detected_category": "pizza",
+    "has_schema": false,
+    "has_local_business_schema": false,
+    "schema_types_found": [],
+    "phones_found": ["(555) 555-0142"],
+    "addresses_found": [],
+    "has_faq": false,
+    "faq_questions_found": []
+  },
+  "fallback_reason": "Cached sample used because this proof of concept could not reach the live site from the current network. Bundled so the demo works offline."
+}

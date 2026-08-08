@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Flask / FastAPI local runtime
+instance/
+.env
+.flaskenv
+
+# Generated audit history (runtime data, not source)
+data/audits.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
